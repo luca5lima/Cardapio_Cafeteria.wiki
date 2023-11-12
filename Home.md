@@ -37,8 +37,11 @@ Para manter o mesmo tema de cores que você já usa (preto e marrom),
 mude a cor de quando o link é visitado para preto e use marrom para 
 quando o link for realmente clicado.
 ```css
-a:visited {  color: black;}
+a:visited {  
+color: black;}
 
-a:hover {  color: brown;}
+a:hover {  
+color: brown;}
 
-a:active {  color: brown;}
+a:active {  
+color: brown;}
