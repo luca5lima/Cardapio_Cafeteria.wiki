@@ -1,4 +1,4 @@
-<h1>Links</h1>
+<h1>Estilização dos Links no CSS</h1>
 <h2>Etapa 79</h2>
 <p>A cor padrão de um link que ainda não foi clicado normalmente é azul. 
 A cor padrão de um link que já foi visitado em uma página normalmente 
@@ -7,7 +7,10 @@ Para deixar os links de rodapé da mesma cor, independentemente de um
 link ter sido visitado, use um seletor de tipo para o elemento âncora 
 (a) e use o valor preto para a propriedade color.</p>
 
-`a{  color: black;}`
+```css
+a{  
+color: black;}
+```
 
 <h2>Etapa 80</h2>
 <p>Você altera as propriedades de um link quando o link foi realmente 
@@ -15,7 +18,10 @@ visitado usando um pseudo-seletor que se parece com <strong>a:visited { property
 Alterar a cor do rodapé Visite nosso site para ficar cinza quando 
 um usuário visitar o link.</p>
 
-`a:visited {  color: grey;}`
+```css
+a:visited {  
+color: grey;}
+```
 
 <h2>Etapa 81</h2>
 <p>Você altera as propriedades de um link quando o mouse passa sobre eles 
@@ -23,19 +29,26 @@ usando um pseudo-seletor que se parece com a:hover { propertyName: propertyValue
 Alterar a cor do rodapé Visite nosso site para ficar marrom quando um 
 usuário passar o mouse sobre ele.</p>
 
-`a:hover {  color: brown;}`
+```css
+a:hover {  
+color: brown;}
+```
 
 <h2>Etapa 82</h2>
 <p>Você altera as propriedades de um link quando o link está sendo clicado 
 usando um pseudo-seletor que se parece com a:active { propertyName: propertyValue; }.
 Alterar a cor do rodapé Visite nosso site para ficar branco quando clicado.</p>
 
-`a:active {   color: white; }`
+```css
+a:active {  
+color: white; }
+```
 
 ## Etapa 83
 Para manter o mesmo tema de cores que você já usa (preto e marrom), 
 mude a cor de quando o link é visitado para preto e use marrom para 
 quando o link for realmente clicado.
+
 ```css
 a:visited {  
 color: black;}
@@ -45,3 +58,4 @@ color: brown;}
 
 a:active {  
 color: brown;}
+```
