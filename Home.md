@@ -1,15 +1,19 @@
-Etapa 79
+# Links
+
+## Etapa 79
+
 A cor padrão de um link que ainda não foi clicado normalmente é azul. 
 A cor padrão de um link que já foi visitado em uma página normalmente 
 é roxa.
 Para deixar os links de rodapé da mesma cor, independentemente de um 
 link ter sido visitado, use um seletor de tipo para o elemento âncora 
 (a) e use o valor preto para a propriedade color.
+
 a{
   color: black;
 }
 
-Etapa 80
+## Etapa 80
 Você altera as propriedades de um link quando o link foi realmente 
 visitado usando um pseudo-seletor que se parece com 
 a:visited { propertyName: propertyValue; }.
@@ -19,7 +23,7 @@ a:visited {
   color: grey;
 }
 
-Etapa 81
+## Etapa 81
 Você altera as propriedades de um link quando o mouse passa sobre eles 
 usando um pseudo-seletor que se parece com 
 a:hover { propertyName: propertyValue; }.
@@ -29,7 +33,7 @@ a:hover {
   color: brown;
 }
 
-Etapa 82
+## Etapa 82
 Você altera as propriedades de um link quando o link está sendo clicado 
 usando um pseudo-seletor que se parece com 
 a:active { propertyName: propertyValue; }.
@@ -38,7 +42,7 @@ a:active {
   color: white; 
 }
 
-Etapa 83
+## Etapa 83
 Para manter o mesmo tema de cores que você já usa (preto e marrom), 
 mude a cor de quando o link é visitado para preto e use marrom para 
 quando o link for realmente clicado.
