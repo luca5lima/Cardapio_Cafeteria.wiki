@@ -32,13 +32,13 @@ Alterar a cor do rodapé Visite nosso site para ficar branco quando clicado.</p>
 
 `a:active {   color: white; }`
 
-<h2>Etapa 83</h2>
-<p>Para manter o mesmo tema de cores que você já usa (preto e marrom), 
+## Etapa 83
+Para manter o mesmo tema de cores que você já usa (preto e marrom), 
 mude a cor de quando o link é visitado para preto e use marrom para 
-quando o link for realmente clicado.</p>
+quando o link for realmente clicado.
+```css
+a:visited {  color: black;}
 
-`a:visited {  color: black;}`
+a:hover {  color: brown;}
 
-`a:hover {  color: brown;}`
-
-`a:active {  color: brown;}`
+a:active {  color: brown;}
