@@ -45,9 +45,9 @@ color: white; }
 ```
 
 ## Etapa 83
-Para manter o mesmo tema de cores que você já usa (preto e marrom), 
+<p>Para manter o mesmo tema de cores que você já usa (preto e marrom), 
 mude a cor de quando o link é visitado para preto e use marrom para 
-quando o link for realmente clicado.
+quando o link for realmente clicado.</p>
 
 ```css
 a:visited {  
