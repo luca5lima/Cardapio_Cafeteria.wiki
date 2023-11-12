@@ -2,8 +2,8 @@
 <h2>Etapa 79</h2>
 <p>A cor padrão de um link que ainda não foi clicado normalmente é azul. 
 A cor padrão de um link que já foi visitado em uma página normalmente 
-é roxa.
-Para deixar os links de rodapé da mesma cor, independentemente de um 
+é roxa.</p>
+<p>Para deixar os links de rodapé da mesma cor, independentemente de um 
 link ter sido visitado, use um seletor de tipo para o elemento âncora 
 (a) e use o valor preto para a propriedade color.</p>
 
