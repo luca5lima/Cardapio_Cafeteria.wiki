@@ -9,7 +9,8 @@ link ter sido visitado, use um seletor de tipo para o elemento âncora
 
 ```css
 a{  
-color: black;}
+  color: black;
+}
 ```
 
 <h2>Etapa 80</h2>
@@ -20,7 +21,8 @@ um usuário visitar o link.</p>
 
 ```css
 a:visited {  
-color: grey;}
+  color: grey;
+}
 ```
 
 <h2>Etapa 81</h2>
@@ -31,7 +33,8 @@ usuário passar o mouse sobre ele.</p>
 
 ```css
 a:hover {  
-color: brown;}
+  color: brown;
+}
 ```
 
 <h2>Etapa 82</h2>
@@ -41,7 +44,8 @@ Alterar a cor do rodapé Visite nosso site para ficar branco quando clicado.</p>
 
 ```css
 a:active {  
-color: white; }
+  color: white; 
+}
 ```
 
 ## Etapa 83
@@ -51,11 +55,14 @@ quando o link for realmente clicado.</p>
 
 ```css
 a:visited {  
-color: black;}
+  color: black;
+}
 
 a:hover {  
-color: brown;}
+  color: brown;
+}
 
 a:active {  
-color: brown;}
+  color: brown;
+}
 ```
