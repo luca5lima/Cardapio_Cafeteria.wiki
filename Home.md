@@ -1,4 +1,4 @@
-<h1>Estilização dos Links no CSS</h1>
+<h1>Estilização dos Links com CSS</h1>
 <h2>Etapa 79</h2>
 <p>A cor padrão de um link que ainda não foi clicado normalmente é azul. 
 A cor padrão de um link que já foi visitado em uma página normalmente 
@@ -67,7 +67,7 @@ a:active {
 }
 ```
 
-<h1>Inserir e Centralizar imagens no CSS</h1>
+<h1>Inserir e Centralizar Imagens com CSS</h1>
 <h2>Etapa 88</h2>
 <p>O menu parece bom, mas além da imagem de fundo dos grãos de café, 
 é principalmente apenas texto.
