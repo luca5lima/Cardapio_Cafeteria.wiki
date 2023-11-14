@@ -102,8 +102,9 @@ URL https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg.
 Dê à imagem um valor alternativo de ícone de torta.</p>
 
 ```html
-          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg" alt="pie icon">
           <h2>Desserts</h2>
+          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg" alt="pie icon"/>
+
 ```
 
 <h2>Etapa 91</h2>
